@@ -1,16 +1,5 @@
 
 SET search_path TO kelompok_xx;
-
-/* fn_daftar_keterlambatan
-   Tujuan    : menyusun daftar transaksi yang belum dikembalikan dan sudah
-               lewat jatuh tempo pada tanggal cek, lengkap dengan kontak
-               pelanggan, unit yang dibawa, dan estimasi denda berjalan
-   Parameter : p_tgl_cek       date     tanggal acuan pengecekan
-               p_faktor_denda  numeric  faktor denda (NULL = pakai
-                                        nilai tabel pengaturan)
-   Kembalian : tabel id_sewa, nama, no_hp, unit_dibawa, jumlah_unit,
-               tgl_jatuh_tempo, hari_telat, estimasi_denda
-   Pembuat   : [Nama Anggota 2] */
 CREATE OR REPLACE FUNCTION fn_daftar_keterlambatan(
     p_tgl_cek date, p_faktor_denda numeric DEFAULT NULL)
 RETURNS TABLE (id_sewa int, nama varchar, no_hp varchar, unit_dibawa text,
