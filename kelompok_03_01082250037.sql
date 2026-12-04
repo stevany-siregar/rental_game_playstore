@@ -1,10 +1,4 @@
-/* =====================================================================
-   kelompok_XX_<NIM_ANGGOTA_2>.sql
-   Studi Kasus 4.2 : Penagihan keterlambatan dan proses pengembalian
-                     unit untuk petugas pengembalian
-   Pembuat         : [Nama Anggota 2]
-   Prasyarat       : kelompok_XX_database.sql sudah dijalankan
-   ===================================================================== */
+
 SET search_path TO kelompok_xx;
 
 /* fn_daftar_keterlambatan
