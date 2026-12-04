@@ -87,18 +87,6 @@ END;
 $$ LANGUAGE plpgsql;
 
 
-/* pr_proses_pengembalian
-   Tujuan    : memproses pengembalian SEMUA unit dalam satu transaksi
-               sekaligus: hitung denda per unit (faktor x tarif x hari
-               telat) dan simpan pada detail, simpan tgl_kembali
-               dan total_denda, kembalikan
-               status unit menjadi 'tersedia', dan tandai unit yang rusak
-   Parameter : p_id_sewa          int      transaksi yang dikembalikan
-               p_tgl_kembali      date     tanggal pengembalian
-               p_kode_unit_rusak  text[]   unit yang kembali rusak (opsional)
-               p_faktor_denda     numeric  faktor denda (NULL = pakai
-                                        nilai tabel pengaturan)
-   Pembuat   : [Nama Anggota 2] */
 CREATE OR REPLACE PROCEDURE pr_proses_pengembalian(
     p_id_sewa         int,
     p_tgl_kembali     date,
